@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sensi dos Famosos FF</title>
+<style>
+:root{--bg:#090d18;--panel:#121a2b;--panel2:#19243a;--line:#2b3a58;--text:#f4f7ff;--muted:#9eabc4;--orange:#ff8a24;--cyan:#39d9e6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#263657 0,#0b1120 42%,var(--bg) 75%);color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+header{padding:30px 16px 22px;text-align:center;border-bottom:1px solid var(--line);background:#090e1bd9}
+.logo{display:inline-block;border:2px solid var(--orange);color:var(--orange);font-weight:900;letter-spacing:3px;padding:7px 13px;transform:skew(-8deg);margin-bottom:12px}
+h1{font-size:clamp(28px,6vw,48px);margin:5px 0;text-transform:uppercase;font-weight:1000;letter-spacing:1px}
+h1 span{color:var(--orange)}header p{color:var(--muted);margin:8px 0 0}
+.wrap{max-width:1050px;margin:auto;padding:22px 14px 50px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+input,select{background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:13px 14px;font-size:15px;outline:none}
+input{flex:1;min-width:190px}select{min-width:150px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:17px;box-shadow:0 8px 24px #0004}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:13px}
+.name{font-size:20px;font-weight:900}.tag{font-size:10px;letter-spacing:.6px;color:var(--cyan);border:1px solid #247b88;padding:5px 7px;border-radius:20px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat{background:#0b1220;border:1px solid #263550;border-radius:10px;padding:9px}
+.stat small{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}
+.stat strong{font-size:20px}
+.actions{display:flex;gap:8px;margin-top:13px}
+button{border:0;border-radius:10px;padding:11px 12px;font-weight:800;cursor:pointer}
+.copy{background:var(--orange);color:#1a1006;flex:1}.edit{background:#263550;color:white}
+.note{color:var(--muted);font-size:12px;line-height:1.5;margin:12px 0 0}
+.pending{padding:17px;background:#0b1220;border:1px dashed #52617b;border-radius:12px;color:var(--muted);font-size:13px;line-height:1.5}
+.source{font-size:12px;color:var(--cyan);text-decoration:none}.source:hover{text-decoration:underline}
+footer{margin-top:24px;color:var(--muted);font-size:12px;line-height:1.6;text-align:center}
+.empty{text-align:center;color:var(--muted);padding:35px;display:none}
+.modal{display:none;position:fixed;inset:0;background:#000b;align-items:center;justify-content:center;padding:16px;z-index:3}
+.modalbox{width:min(420px,100%);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.modalbox h2{margin-top:0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:9px}.fields label{font-size:12px;color:var(--muted)}.fields input{width:100%;min-width:0;margin-top:5px;padding:10px}
+.modal-actions{display:flex;gap:8px;margin-top:14px}.save{background:var(--orange);flex:1}.cancel{background:#263550;color:white}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">FF • SENSI</div>
+  <h1>SENSI DOS <span>FAMOSOS</span></h1>
+  <p>Encontre, compare e copie configurações de Free Fire.</p>
+</header>
+<main class="wrap">
+  <p style="color:#9eabc4;margin:0 0 18px">Influenciadores e sensibilidades disponíveis nesta página:</p>
+  <section class="grid" id="grid">
+<article class="card"><div class="top"><div class="name">Marechal</div><span class="tag">Referência publicada</span></div><div class="stats"><div class="stat"><small>Geral</small><strong>128</strong></div><div class="stat"><small>Ponto vermelho</small><strong>112</strong></div><div class="stat"><small>Mira 2x</small><strong>98</strong></div><div class="stat"><small>Mira 4x</small><strong>106</strong></div><div class="stat"><small>Mira AWM</small><strong>50</strong></div><div class="stat"><small>Olhadinha</small><strong>50</strong></div></div><p class="note">Valores publicados pelo Free Fire Mania.</p><p><a class="source" href="https://www.freefiremania.com.br/dica/sensibilidade-marechal.html" target="_blank" rel="noopener">Ver fonte consultada ↗</a></p></article><article class="card"><div class="top"><div class="name">Fantasma</div><span class="tag">Referência da comunidade</span></div><div class="stats"><div class="stat"><small>Geral</small><strong>184</strong></div><div class="stat"><small>Ponto vermelho</small><strong>100</strong></div><div class="stat"><small>Mira 2x</small><strong>149</strong></div><div class="stat"><small>Mira 4x</small><strong>100</strong></div><div class="stat"><small>Mira AWM</small><strong>100</strong></div><div class="stat"><small>Olhadinha</small><strong>100</strong></div></div><p class="note">Configuração compartilhada pela comunidade no Mobileverso; não é confirmação oficial do Fantasma.</p><p><a class="source" href="https://mobileverso.com.br/freefire/sensi/965" target="_blank" rel="noopener">Ver fonte consultada ↗</a></p></article><article class="card"><div class="top"><div class="name">Nobru</div><span class="tag">Emulador / PC</span></div><div class="stats"><div class="stat"><small>Geral</small><strong>0</strong></div><div class="stat"><small>Ponto vermelho</small><strong>0</strong></div><div class="stat"><small>Mira 2x</small><strong>60</strong></div><div class="stat"><small>Mira 4x</small><strong>10</strong></div><div class="stat"><small>Mira AWM</small><strong>0</strong></div><div class="stat"><small>Olhadinha</small><strong>14</strong></div></div><p class="note">Configuração publicada para emulador; não é uma sensi de celular.</p><p><a class="source" href="https://www.freefiremania.com.br/dica/sensibilidade-do-nobru-no-free-fire.html" target="_blank" rel="noopener">Ver fonte consultada ↗</a></p></article><article class="card"><div class="top"><div class="name">Freitas</div><span class="tag">Referência publicada</span></div><div class="stats"><div class="stat"><small>Geral</small><strong>66</strong></div><div class="stat"><small>Ponto vermelho</small><strong>78</strong></div><div class="stat"><small>Mira 2x</small><strong>80</strong></div><div class="stat"><small>Mira 4x</small><strong>76</strong></div><div class="stat"><small>Mira AWM</small><strong>0</strong></div><div class="stat"><small>Olhadinha</small><strong>200</strong></div></div><p class="note">Valores publicados pelo Free Fire Mania.</p><p><a class="source" href="https://www.freefiremania.com.br/dica/sensibilidade-freitas.html" target="_blank" rel="noopener">Ver fonte consultada ↗</a></p></article><article class="card"><div class="top"><div class="name">PH</div><span class="tag">A confirmar</span></div><div class="pending">Ainda não há números atuais confirmados.</div><p class="note">Ainda não há números atuais confirmados.</p></article><article class="card"><div class="top"><div class="name">PHZIN</div><span class="tag">Referência da comunidade</span></div><div class="stats"><div class="stat"><small>Geral</small><strong>172</strong></div><div class="stat"><small>Ponto vermelho</small><strong>149</strong></div><div class="stat"><small>Mira 2x</small><strong>144</strong></div><div class="stat"><small>Mira 4x</small><strong>176</strong></div><div class="stat"><small>Mira AWM</small><strong>89</strong></div><div class="stat"><small>Olhadinha</small><strong>94</strong></div></div><p class="note">Não é confirmação oficial do PHZIN.</p><p><a class="source" href="https://mobileverso.com.br/freefire/sensi/1115" target="_blank" rel="noopener">Ver fonte consultada ↗</a></p></article><article class="card"><div class="top"><div class="name">Deusa</div><span class="tag">Referência da comunidade</span></div><div class="stats"><div class="stat"><small>Geral</small><strong>122</strong></div><div class="stat"><small>Ponto vermelho</small><strong>170</strong></div><div class="stat"><small>Mira 2x</small><strong>140</strong></div><div class="stat"><small>Mira 4x</small><strong>130</strong></div><div class="stat"><small>Mira AWM</small><strong>0</strong></div><div class="stat"><small>Olhadinha</small><strong>168</strong></div></div><p class="note">Não é confirmação oficial da Deusa.</p><p><a class="source" href="https://mobileverso.com.br/freefire/sensi/510" target="_blank" rel="noopener">Ver fonte consultada ↗</a></p></article><article class="card"><div class="top"><div class="name">Turzin / Thurzin</div><span class="tag">A confirmar</span></div><div class="pending">Ainda não há números atuais confirmados.</div><p class="note">Ainda não há números atuais confirmados.</p></article><article class="card"><div class="top"><div class="name">Bach</div><span class="tag">A confirmar</span></div><div class="pending">Ainda não há números atuais confirmados.</div><p class="note">Ainda não há números atuais confirmados.</p></article><article class="card"><div class="top"><div class="name">Black</div><span class="tag">A confirmar</span></div><div class="pending">Ainda não há números atuais confirmados.</div><p class="note">Ainda não há números atuais confirmados.</p></article></section>
+  <div class="empty" id="empty" style="display:none">Nenhum influenciador encontrado.</div>
+</main>
+
+</body>
+</html>
